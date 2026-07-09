@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         // Updated specific to this project
-        APP_NAME = 'Employee-Management'
+        APP_NAME = 'EmployeeManagement'
         BUILD_ENV = 'Development'
     }
 
